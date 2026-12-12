@@ -24,6 +24,7 @@ export type Database = {
           restaurant_id: string
           vendor_name: string | null
         }
+        ComputedFields: never
         Insert: {
           alias: string
           created_at?: string
@@ -96,6 +97,7 @@ export type Database = {
           vendor_id: string | null
           yield_pct: number
         }
+        ComputedFields: never
         Insert: {
           added_sugar_per_100?: number | null
           allergens?: string[] | null
@@ -207,6 +209,7 @@ export type Database = {
           uncertain_note: string | null
           unit_price: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string
@@ -300,6 +303,7 @@ export type Database = {
           vendor_id: string | null
           vendor_name: string | null
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           approved_by?: string | null
@@ -391,6 +395,7 @@ export type Database = {
           name: string
           restaurant_id: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           created_at?: string
@@ -426,6 +431,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -458,6 +464,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           average_grams: number
           created_at?: string
@@ -494,6 +501,7 @@ export type Database = {
           restaurant_id: string
           vendor_name: string | null
         }
+        ComputedFields: never
         Insert: {
           base_unit: string
           cost_per_base: number
@@ -571,6 +579,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -601,6 +610,7 @@ export type Database = {
           portion_quantity: number | null
           portion_unit_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           grams?: number | null
@@ -658,6 +668,7 @@ export type Database = {
           sub_recipe_id: string | null
           unit: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -709,16 +720,17 @@ export type Database = {
           id: string
           recipe_id: string
           restaurant_id: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           version: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
           id?: string
           recipe_id: string
           restaurant_id: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           version: number
         }
         Update: {
@@ -727,7 +739,7 @@ export type Database = {
           id?: string
           recipe_id?: string
           restaurant_id?: string
-          snapshot?: Json
+          snapshot?: NonNullable<Json>
           version?: number
         }
         Relationships: [
@@ -769,6 +781,7 @@ export type Database = {
           updated_at: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           batch_yield_qty?: number
           batch_yield_unit?: string
@@ -830,6 +843,7 @@ export type Database = {
           role: Database["public"]["Enums"]["member_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -865,6 +879,7 @@ export type Database = {
           owner_id: string
           price_alert_threshold_pct: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -895,6 +910,7 @@ export type Database = {
           restaurant_id: string
           row_count: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -948,6 +964,7 @@ export type Database = {
           restaurant_id: string
           sale_date: string | null
         }
+        ComputedFields: never
         Insert: {
           discounts?: number
           id?: string
@@ -1006,6 +1023,7 @@ export type Database = {
           restaurant_id: string
           sales_item_name: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           ignored?: boolean
@@ -1043,6 +1061,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -1062,6 +1081,7 @@ export type Database = {
           name: string
           restaurant_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
